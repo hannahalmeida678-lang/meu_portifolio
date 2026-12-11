@@ -1,0 +1,177 @@
+
+
+    body{
+            
+            height: 100vh;
+          /* da um degrade na imagem */
+
+        background-image: linear-gradient(135deg, #9e9aeb, #ee9fc7)
+}
+
+
+/* animações */
+    .simbolo{
+            margin: 10px;
+            width: 150px;
+            height: 150px;
+            animation: flutuar 3s ease-in-out infinite;
+        }
+
+         .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: auto;
+            background-color: blueviolet;
+            padding: 15px;
+            color: aliceblue;
+            border-bottom: 5px solid rgb(30, 13, 92);
+            border-radius: 15px;
+        }
+
+        @keyframes 
+        flutuar{
+        0%{
+            transform: translateY(0px);
+        }
+       
+        50%{
+            transform: translateY(19px);
+        }
+        100%{
+            transform: translateY(0px);
+        }
+    }
+    /* animação de botão */
+
+    .voltar{
+    color: blueviolet;
+  display: inline-block;
+            background-color: #1e00ff;
+            color: #ffffff;
+            /*retira o sublinhado do link*/
+            text-decoration: none;
+            /* 14px em cima e 28px nas laterais */
+            padding: 14px 28px;
+            /* arredondar os cantos */
+            border-radius: 10px;
+            font-weight: 700;
+            transition: all 0.10s ease;
+}
+.voltar:hover{
+    background-color: #8174f2;
+            transform: translateY(-3px);
+}
+.voltar:active{
+    background-color: #8174f2;
+            transform: translateY(-3px);
+}
+
+.Github{
+   
+    color: blueviolet;
+  display: inline-block;
+            background-color: #ff00dd;
+            color: #ffffff;
+            /*retira o sublinhado do link*/
+            text-decoration: none;
+            /* 14px em cima e 28px nas laterais */
+            padding: 14px 28px;
+            /* arredondar os cantos */
+            border-radius: 10px;
+            font-weight: 700;
+            transition: all 0.10s ease;
+}
+.Github:hover{
+   
+    background-color: #eba3f5;
+            transform: translateY(-3px);
+
+
+    body{
+            
+            height: 100vh;
+          /* da um degrade na imagem */
+
+        background-image: linear-gradient(135deg, #9e9aeb, #ee9fc7)
+}
+
+
+/* animações */
+    .simbolo{
+            margin: 10px;
+            width: 150px;
+            height: 150px;
+            animation: flutuar 3s ease-in-out infinite;
+        }
+
+         .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: auto;
+            background-color: blueviolet;
+            padding: 15px;
+            color: aliceblue;
+            border-bottom: 5px solid rgb(30, 13, 92);
+            border-radius: 15px;
+        }
+
+        @keyframes 
+        flutuar{
+        0%{
+            transform: translateY(0px);
+        }
+       
+        50%{
+            transform: translateY(19px);
+        }
+        100%{
+            transform: translateY(0px);
+        }
+    }
+    /* animação de botão */
+
+    .voltar{
+    color: blueviolet;
+  display: inline-block;
+            background-color: #1e00ff;
+            color: #ffffff;
+            /*retira o sublinhado do link*/
+            text-decoration: none;
+            /* 14px em cima e 28px nas laterais */
+            padding: 14px 28px;
+            /* arredondar os cantos */
+            border-radius: 10px;
+            font-weight: 700;
+            transition: all 0.10s ease;
+}
+.voltar:hover{
+    background-color: #8174f2;
+            transform: translateY(-3px);
+}
+.voltar:active{
+    background-color: #8174f2;
+            transform: translateY(-3px);
+}
+
+.Github{
+    color: blueviolet;
+  display: inline-block;
+            background-color: #ff00dd;
+            color: #ffffff;
+            /*retira o sublinhado do link*/
+            text-decoration: none;
+            /* 14px em cima e 28px nas laterais */
+            padding: 14px 28px;
+            /* arredondar os cantos */
+            border-radius: 10px;
+            font-weight: 700;
+            transition: all 0.10s ease;
+}
+.Github:hover{
+    background-color: #eba3f5;
+            transform: translateY(-3px);
+
+}
+}
